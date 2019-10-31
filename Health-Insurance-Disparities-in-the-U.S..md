@@ -61,7 +61,8 @@ Link: https://www2.census.gov/programs-surveys/demo/tables/p60/267/table2.x
 ![Uninsured rate by congressional district 2018](https://github.com/dvrk2000/HI-Project/blob/master/visualizations/Map_Uninsured_Rate_2018.png) 
 
 
-* This image presents how health insurance programs change over from 1997 to 2017 with difference policies implemented. For curves 1, 3, 5, they are the policies that are in processing steps. For curves 2 and 4, they represent changes to survey instruments like follow-up verification questions. It is obvious that with different policies adaptation, the overall uninsurance rate is decreasing.  
+* This image presents how health insurance programs change over from 1997 to 2017 with difference policies implemented. For curves 1, 3, 5, they are the policies that are in processing steps. For curves 2 and 4, they represent changes to survey instruments like follow-up verification questions. It is obvious that with different policies adaptation, the overall uninsurance rate is decreasing. 
+ 
 ![measuring health insurance coverage](https://github.com/dvrk2000/HI-Project/blob/master/visualizations/Measuring_HI_Coverage.png)
 
 &nbsp;
