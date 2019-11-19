@@ -62,9 +62,6 @@ Link: https://gis.cdc.gov/grasp/diabetes/DiabetesAtlas.html#
 ## **Conclusion**
 
 &nbsp;
-## **Acknowledgements (if necessary)**
-
-&nbsp;
 ## **References**
 [1] Diabetes Research Institute Foundation. (n.d.). Diabetes Statistics. Retrieved from 
 https://www.diabetesresearch.org/diabetes-statistics
