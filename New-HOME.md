@@ -40,33 +40,6 @@ Link: https://gis.cdc.gov/grasp/diabetes/DiabetesAtlas.html#
 ***
 #### * 2016 Obesity 
 
-(1) Who created it? 
-CDC's Behavioral Risk Factor Surveillance System (BRFSS) and US Census Bureau's Population Estimates Program
-
-(2) Why was it created?
-The data set is to provide state-specific information on behavioral risk factors and preventive health practices
-
-(3) Where did you access it?
-United States Diabetes Surveillance System 
-
-(4) What represents an observation?
-Each county in each State
-
-(5) What variables does each observation have?
-Sates, County FIPS, Percentage, Lower limit, Upper limit
-
-(6) How big is the data set? 
-3226 observations and 5 variables
-
-(7) Describe the strengths and weakness of the data set
-
-The data set is a state-based telephone survey of the adult population aged 18 years or older. The telephone survey is a self-report and one of the advantages of self-report data is that it can be easy to collect. The self-reports can be made privately or anonymously to protect sensitive information and perhaps promote truthful responses. Similarly, the closed questions of the self-reported dataset are quantifiable which can be summarised as tables and graphs and compared. However, self-report data has limitations. People are often biased when they report on their own experiences, so they are more likely to report experiences that are considered to be socially which can lead to giving untruthful responses.
-
-
-(8) How did you reshape data? How are missing values handled? 
-
-We join each data sets and missing values are represented by the symbol NA 
-
 Link: https://gis.cdc.gov/grasp/diabetes/DiabetesAtlas.html#
 
 ***
