@@ -70,9 +70,9 @@ The overall strengths of this project is that we have good, relevant data that i
 | County | Each county in each state | String | Categorical |
 | State | Each state in the US | String | Categorical |
 | CountyFIPS | A five-digit Federal Information Processing Standards code which uniquely identified counties and county equivalents in the United States | Integer | Categorical |
-| Percentage | A proportion | Double | Continues |
-| Lower Limit | Lower limit proportion | Double | Continues |
-| Upper Limi | Upper limit proportion | Double | Continues |
+| Percentage | A proportion | Double | Continuous |
+| Lower Limit | Lower limit proportion | Double | Continuous |
+| Upper Limi | Upper limit proportion | Double | Continuous |
 
 &nbsp;
 ## **Appendix 2: Reflections**
