@@ -67,12 +67,12 @@ The overall strengths of this project is that we have good, relevant data that i
 ## **Appendix 1: Data Dictionary**
 | Variable Name | Description | Data Type | Measurement Type | 
 | ----------- | ----------- | ----------- | ----------- |
-| County | Each county in each state | Character | 1 column 3226 rows |
-| State | Each state in the US | Character | 1 column 3226 rows |
-| CountyFIPS | A five-digit Federal Information Processing Standards code which uniquely identified counties and county equivalents in the United States | Integer | 1 column 3226 rows |
-| Percentage | A proportion | Integer | 1 column 3226 rows |
-| Lower Limit | The smallest possible quantity | Integer | 1 column 3226 rows |
-| Upper Limi | The largest possible quantity | Integer | 1 column 3226 rows |
+| County | Each county in each state | String | categorical |
+| State | Each state in the US | String | categorical |
+| CountyFIPS | A five-digit Federal Information Processing Standards code which uniquely identified counties and county equivalents in the United States | Integer | categorical |
+| Percentage | A proportion | Double | Continues |
+| Lower Limit | The smallest possible quantity | Double | Continues |
+| Upper Limi | The largest possible quantity | Double | Continues |
 
 &nbsp;
 ## **Appendix 2: Reflections**
