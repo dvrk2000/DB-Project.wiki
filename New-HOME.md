@@ -37,15 +37,18 @@ Some of the risk factors for diabetes are obesity and physical inactivity [[3]](
 
 Link: https://gis.cdc.gov/grasp/diabetes/DiabetesAtlas.html#
 
-***
 #### * 2016 Obesity 
 
 Link: https://gis.cdc.gov/grasp/diabetes/DiabetesAtlas.html#
 
-***
 #### * 2016 Physical Inactivity 
 
 Link: https://gis.cdc.gov/grasp/diabetes/DiabetesAtlas.html#
+***
+Data set is collected in 2016 from CDC's Behavioral Risk Factor Surveillance System (BRFSS) and the US Census Bureau's Population Estimates Program was used to obtain county-level estimates of diagnosed diabetes, obesity, and physical inactivity and published on the Center for Disease Control (CDC). This data set is to provide state-specific information on behavioral risk factors and preventive health practices. In this data set, there are 3226 observations and 5 variables. Each county of each state represents an observation and there are five variables in each observation including States, County FIPS, Percentage, Lower limit and Upper limit. All data sets are clean and organized, we don’t really reshape it too much. we just join each data set and compare each other. For the missing values which are represented by the symbol NA, we using na.rm to excluding missing values from analyses. 
+
+The data set is a state-based telephone survey of the adult population aged 18 years or older. The telephone survey is a self-report and one of the advantages of self-report data is that it can be easy to collect. The self-reports can be made privately or anonymously to protect sensitive information and perhaps promote truthful responses. Similarly, the closed questions of the self-reported dataset are quantifiable which can be summarised as tables and graphs and compared. However, self-report data has limitations. People are often biased when they report on their own experiences, so they are more likely to report experiences that are considered to be socially which can lead to giving untruthful responses. 
+
 
 &nbsp;
 ## **Information Visualizations**
