@@ -69,6 +69,10 @@ The overall strengths of this project is that we have good, relevant data that i
 | ----------- | ----------- | ----------- | ----------- |
 | County | Each county in each state | Character | 1 column 3226 rows |
 | State | Each state in the US | Character | 1 column 3226 rows |
+| CountyFIPS | A five-digit Federal Information Processing Standards code which uniquely identified counties and county equivalents in the United States | Integer | 1 column 3226 rows |
+| Percentage | A proportion | Integer | 1 column 3226 rows |
+| Lower Limit | The smallest possible quantity | Integer | 1 column 3226 rows |
+| Upper Limi | The largest possible quantity | Integer | 1 column 3226 rows |
 
 &nbsp;
 ## **Appendix 2: Reflections**
