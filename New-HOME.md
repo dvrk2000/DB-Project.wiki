@@ -65,6 +65,10 @@ The overall strengths of this project is that we have good, relevant data that i
 
 &nbsp;
 ## **Appendix 1: Data Dictionary**
+| Variable Name | Description | Data Type | Measurement Type | 
+| ----------- | ----------- | ----------- | ----------- |
+| County | Each county in each state | Character | 1 column 3226 rows |
+| State | Each state in the US | Character | 1 column 3226 rows |
 
 &nbsp;
 ## **Appendix 2: Reflections**
