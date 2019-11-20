@@ -33,6 +33,9 @@ Some of the risk factors for diabetes are obesity and physical inactivity [[3]](
 
 &nbsp;
 ## **The data sets**
+
+The large data set of diseases from the Center for Disease Control (CDC) which are broken down to the three data sets are diagnosed diabetes, obesity and physical inactivity. Each data set has the same format, here is the description of the data set: 
+
 #### * 2016 Diagnosed Diabetes 
 
 Link: https://gis.cdc.gov/grasp/diabetes/DiabetesAtlas.html#
@@ -65,6 +68,9 @@ The overall strengths of this project is that we have good, relevant data that i
 
 &nbsp;
 ## **Appendix 1: Data Dictionary**
+
+The large data set of diseases from the Center for Disease Control (CDC) which are broken down to the three data sets are diagnosed diabetes, obesity and physical inactivity. Each data set has the same format, here is the data dictionary: 
+
 | Variable Name | Description | Data Type | Measurement Type | 
 | ----------- | ----------- | ----------- | ----------- |
 | County | Each county in each state | String | Categorical |
