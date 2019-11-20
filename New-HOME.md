@@ -76,10 +76,10 @@ The overall strengths of this project is that we have good, relevant data that i
 
 &nbsp;
 ## **Appendix 2: Reflections**
-* Thomas Reflection: 
+* Thomas Reflection: &nbsp;
 	The hardest thing for our project is that we spent our time and effort on our proposal and we got so frustrated with the grade and feedback. Because our dataset did not meet the requirement, we had to start over the project and redirect our goals again. I was glad our teammates were all stayed in a positive attitude and dived into the new project right away. It is my first group coding project. This project strengthens my ability to using and modifying through Github. Although sometimes I really feel aimless, I appreciate that I have teammates that are responsible and can always pull me back. 
 
-* David Reflection: 
+* David Reflection: &nbsp;
 	I believe every one of us feels frustrated for what we got in the proposal, but it did not affect our passion for putting the best for completing this project. I am the main coder for this project. This project stretches my ability in utilizing Rstudio for designing the UI or arranging the web page layouts. Because our datasets are collected by the CDC in a survey, it is easy to group by the information we need. When we were discussing the details about visualizations and general layout, everyone was sharing ideas. It’s good to be in a team. Everyone has their strength and together we achieve greater goals. 
 
 * Bryanna Reflection: 
