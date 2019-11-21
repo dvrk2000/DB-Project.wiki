@@ -67,6 +67,19 @@ The data was uploaded using the read_csv() function to read the csv files. The l
 The overall strengths of this project is that we have good, relevant data that is related to a meaningful topic. Our data was collected in 2016 by the Center for Disease Control (CDC) and measured diabetes, physical inactivity, and obesity at the county level. The CDC is a reliable source for national data collection. Also, diabetes is a rising concern for the U.S. population and involves major political issues like the well-being of the U.S. population and the rising cost of health care. The overall weaknesses of this project is that this data is based on a self-reported telephone survey and that the CDC already produced visualizations similar to ours. There are limitations when it comes to self-reported data conducted over the phone. People could have lied in order to provide answers they thought the surveyors wanted or they thought made them seem better, which is a form of response bias that is often acknowledged. Additionally, the CDC created their own visualizations to show their data, which may make our data analysis seem less significant. The main lessons that the team learned during this process is that teamwork makes the dream work. Collaborating in person makes the project more cohesive and easier to do because we can talk through obstacles and ideas together.
 
 &nbsp;
+## **References**
+[1] Diabetes Research Institute Foundation. (n.d.). Diabetes Statistics. Retrieved from
+https://www.diabetesresearch.org/diabetes-statistics
+
+[2] National Institute of Diabetes and Digestive and Kidney Diseases. (n.d.). Current Burden of
+Diabetes in the U.S. Retrieved from
+https://www.niddk.nih.gov/health-information/communication-programs/ndep/health-professionals/practice-transformation-physicians-health-care-teams/why-transform/current-burden-diabetes-us
+
+[3] National Institute of Diabetes and Digestive and Kidney Diseases. (n.d.). Symptoms & Causes of
+Diabetes. Retrieved from
+https://www.niddk.nih.gov/health-information/diabetes/overview/symptoms-causes
+
+&nbsp;
 ## **Appendix 1: Data Dictionary**
 
 The large data set of diseases from the Center for Disease Control (CDC) which are broken down to the three data sets are diagnosed diabetes, obesity and physical inactivity. Each data set has the same format, here is the data dictionary:
@@ -97,16 +110,3 @@ The large data set of diseases from the Center for Disease Control (CDC) which a
 &nbsp;
 ## **Appendix 3: Use of Envisioning Cards**
 The envisioning cards were used to help explain the problem situation of the project. The direct stakeholders card  and the indirect stakeholders card were used to help identify who the direct and indirect stakeholders were in the situation. The future stakeholders card was used to figure out why this topic matters. The long-term health and well-being card was used in order to understand how the use of this data could provide benefits to people by showing a relationship between physical inactivity and obesity in order to possibly reduce risk factors for diabetes.
-
-&nbsp;
-## **References**
-[1] Diabetes Research Institute Foundation. (n.d.). Diabetes Statistics. Retrieved from
-https://www.diabetesresearch.org/diabetes-statistics
-
-[2] National Institute of Diabetes and Digestive and Kidney Diseases. (n.d.). Current Burden of
-Diabetes in the U.S. Retrieved from
-https://www.niddk.nih.gov/health-information/communication-programs/ndep/health-professionals/practice-transformation-physicians-health-care-teams/why-transform/current-burden-diabetes-us
-
-[3] National Institute of Diabetes and Digestive and Kidney Diseases. (n.d.). Symptoms & Causes of
-Diabetes. Retrieved from
-https://www.niddk.nih.gov/health-information/diabetes/overview/symptoms-causes
